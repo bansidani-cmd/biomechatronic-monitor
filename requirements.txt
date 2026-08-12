@@ -1,0 +1,6 @@
+streamlit
+joblib
+numpy
+matplotlib
+shap
+scikit-learn
