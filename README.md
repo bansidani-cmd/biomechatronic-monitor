@@ -2,6 +2,8 @@
 
 **Live demo:** [biomechatronic-monitor.streamlit.app](https://biomechatronic-monitor.streamlit.app)
 
+**Full comparative writeup:** [ANALYSIS.md](ANALYSIS.md), a detailed comparison of the ECG and EEG pipelines, why performance differs between them, and what it demonstrates about signal specific feature engineering
+
 An interactive application that applies two independently trained classifiers, one for ECG arrhythmia detection and one for EEG seizure detection, to example physiological signal segments. Built on top of two earlier signal processing and machine learning projects, this brings both into a single applied system with real-time prediction and explainability, rather than two separate offline scripts.
 
 ## What it does
